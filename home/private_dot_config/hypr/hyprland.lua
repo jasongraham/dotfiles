@@ -153,7 +153,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Example binds, see https://wiki.hyprland.org/Configuring/Binds/ for more
 hl.bind(mainMod .. " + SHIFT + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + X", hl.dsp.window.close())
-hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("hyprctl reload"))
+hl.bind(mainMod .. " + Q", hl.dsp.reload_config())
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd(session_manager))
 hl.bind(mainMod .. " + SHIFT + SPACE", function()
   hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
@@ -165,7 +165,7 @@ hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd(pw_manager))
 hl.bind(mainMod .. " + F1", function()
   local perf_mode = (hl.get_config("animations.enabled") == false)
   if perf_mode then
-    hl.exec_cmd("hyprctl reload")
+    hl.dispatch(hl.dsp.reload_config())
     return
   end
   hl.config({
