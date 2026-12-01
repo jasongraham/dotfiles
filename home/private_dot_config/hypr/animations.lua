@@ -19,7 +19,7 @@ hl.curve("easeOutBack", { type = "bezier", points = { { 0.16, 1.25 }, { 0.45, 1 
 hl.animation({ leaf = "windows", enabled = true, speed = fast, bezier = "easeOut", style = "popin 50%" })
 hl.animation({ leaf = "windowsIn", enabled = true, speed = fast, bezier = "easeOutBack", style = "popin 50%" })
 hl.animation({ leaf = "layers", enabled = true, speed = faster, bezier = "easeOut", style = "popin" })
-hl.animation({ leaf = "workspaces", enabled = true, speed = fast, bezier = "easeOut", style = "slidefade 50%" })
+hl.animation({ leaf = "workspaces", enabled = true, speed = faster, bezier = "easeOut", style = "slidefade 50%" })
 hl.animation({
   leaf = "specialWorkspace",
   enabled = true,
